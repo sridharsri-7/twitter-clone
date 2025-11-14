@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script type="module">
+      import { v4 as uuidv4 } from "https://jspm.dev/uuid";
+      // console.log(uuidv4());
+      // 36 characters string
+
+      const cars = [
+        {
+          brand: "BMW",
+          model: "X7",
+          price: 4000,
+          uuid: "1c5c50a9-eada-46cd-af4e-25686fd21d54",
+        },
+        {
+          brand: "Toyota",
+          model: "Innova",
+          price: 53000,
+          uuid: "345a8fa1-f38c-4351-b0c9-6a09a7d99957",
+        },
+      ];
+
+      cars.push({
+        brand: "Ford",
+        model: "Mustang",
+        price: 65000,
+        uuid: uuidv4(),
+      });
+
+      console.log(cars);
+    </script>
+  </body>
+</html>
